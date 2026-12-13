@@ -15,11 +15,9 @@ st.set_page_config(
 GOATED_CSS = """
 <style>
 @import url('https://googleapis.com');
-
 html, body, [class*="css"] {
     font-family: 'Plus Jakarta Sans', sans-serif;
 }
-
 .stApp {
     background:
         radial-gradient(circle at 15% 15%, rgba(16, 185, 129, 0.18) 0%, transparent 40%),
@@ -28,13 +26,11 @@ html, body, [class*="css"] {
         linear-gradient(160deg, #050811 0%, #0b1324 50%, #111827 100%);
     color: #f8fafc;
 }
-
 section[data-testid="stSidebar"] {
     background: rgba(7, 11, 22, 0.88);
     backdrop-filter: blur(18px);
     border-right: 1px solid rgba(250, 204, 21, 0.22);
 }
-
 .hero-banner {
     background: linear-gradient(135deg, rgba(220, 38, 38, 0.22), rgba(15, 23, 42, 0.78), rgba(16, 185, 129, 0.18));
     border: 1px solid rgba(250, 204, 21, 0.45);
@@ -44,7 +40,6 @@ section[data-testid="stSidebar"] {
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.15);
     text-align: center;
 }
-
 .hero-pill {
     display: inline-block;
     background: rgba(250, 204, 21, 0.15);
@@ -58,7 +53,6 @@ section[data-testid="stSidebar"] {
     border-radius: 999px;
     margin-bottom: 10px;
 }
-
 .hero-title {
     font-family: 'Cinzel', serif;
     font-size: 2.75rem;
@@ -69,13 +63,11 @@ section[data-testid="stSidebar"] {
     margin: 0;
     line-height: 1.15;
 }
-
 .hero-sub {
     color: #cbd5e1;
     font-size: 1.02rem;
     margin-top: 8px;
 }
-
 .elf-card {
     background: rgba(15, 23, 42, 0.78);
     backdrop-filter: blur(16px);
@@ -84,29 +76,24 @@ section[data-testid="stSidebar"] {
     height: 100%;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
-
 .elf-practical {
     border: 1px solid rgba(56, 189, 248, 0.5);
     box-shadow: 0 12px 35px rgba(14, 165, 233, 0.18);
 }
-
 .elf-sentimental {
     border: 1px solid rgba(244, 114, 182, 0.5);
     box-shadow: 0 12px 35px rgba(236, 72, 153, 0.18);
 }
-
 .elf-chaotic {
     border: 1px solid rgba(192, 132, 252, 0.55);
     box-shadow: 0 12px 35px rgba(168, 85, 247, 0.22);
 }
-
 .elf-header {
     display: flex;
     align-items: center;
     justify-content: space-between;
     margin-bottom: 14px;
 }
-
 .elf-badge {
     font-size: 0.72rem;
     font-weight: 800;
@@ -115,11 +102,9 @@ section[data-testid="stSidebar"] {
     padding: 4px 10px;
     border-radius: 999px;
 }
-
 .badge-practical { background: rgba(56, 189, 248, 0.18); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.4); }
 .badge-sentimental { background: rgba(244, 114, 182, 0.18); color: #f9a8d4; border: 1px solid rgba(244, 114, 182, 0.4); }
 .badge-chaotic { background: rgba(192, 132, 252, 0.18); color: #d8b4fe; border: 1px solid rgba(192, 132, 252, 0.4); }
-
 .gift-box {
     background: rgba(255, 255, 255, 0.06);
     border: 1px solid rgba(255, 255, 255, 0.12);
@@ -127,7 +112,6 @@ section[data-testid="stSidebar"] {
     padding: 12px 14px;
     margin: 12px 0;
 }
-
 .price-tag {
     display: inline-block;
     background: linear-gradient(90deg, #10b981, #059669);
@@ -138,7 +122,6 @@ section[data-testid="stSidebar"] {
     border-radius: 8px;
     margin-top: 6px;
 }
-
 .elf-quote {
     color: #e2e8f0;
     font-size: 0.94rem;
@@ -148,7 +131,6 @@ section[data-testid="stSidebar"] {
     padding-left: 12px;
     margin-top: 12px;
 }
-
 .banter-bubble {
     background: rgba(30, 41, 59, 0.78);
     border: 1px solid rgba(148, 163, 184, 0.25);
@@ -158,7 +140,6 @@ section[data-testid="stSidebar"] {
     font-size: 0.95rem;
     color: #f1f5f9;
 }
-
 .santa-plaque {
     background: linear-gradient(135deg, rgba(127, 29, 29, 0.7) 0%, rgba(15, 23, 42, 0.94) 55%, rgba(120, 53, 15, 0.7) 100%);
     border: 2px solid #facc15;
@@ -167,7 +148,6 @@ section[data-testid="stSidebar"] {
     box-shadow: 0 20px 55px rgba(250, 204, 21, 0.22);
     margin-top: 14px;
 }
-
 .wax-seal {
     display: inline-block;
     background: radial-gradient(circle at 30% 30%, #ef4444, #991b1b);
@@ -181,7 +161,6 @@ section[data-testid="stSidebar"] {
     border-radius: 999px;
     box-shadow: 0 4px 15px rgba(220, 38, 38, 0.5);
 }
-
 .stButton>button {
     width: 100%;
     border-radius: 14px;
@@ -194,13 +173,11 @@ section[data-testid="stSidebar"] {
     box-shadow: 0 8px 24px rgba(220, 38, 38, 0.35);
     transition: all 0.2s ease;
 }
-
 .stButton>button:hover {
     transform: translateY(-2px);
     box-shadow: 0 12px 30px rgba(250, 204, 21, 0.35);
     border-color: #ffffff;
 }
-
 @keyframes snow {
     0% { transform: translateY(-10vh) rotate(0deg); opacity: 0.85; }
     100% { transform: translateY(105vh) rotate(360deg); opacity: 0.15; }
@@ -215,7 +192,6 @@ section[data-testid="stSidebar"] {
     animation: snow linear infinite;
 }
 </style>
-
 <div class="snowflake" style="left:6%; font-size:1.1rem; animation-duration:10s;">❄️</div>
 <div class="snowflake" style="left:19%; font-size:0.85rem; animation-duration:14s; animation-delay:2s;">❅</div>
 <div class="snowflake" style="left:33%; font-size:1.2rem; animation-duration:11s; animation-delay:4s;">❄️</div>
@@ -249,11 +225,9 @@ with st.sidebar:
         api_key = st.text_input("🔑 Gemini API Key", type="password", placeholder="Paste AIzaSy... key")
     else:
         st.success("🟢 Workshop AI Core: ONLINE")
-
     st.divider()
     st.markdown("### ⚡ Quick-Load Demo Profiles")
     chosen_sample = st.selectbox("Autofill a Persona:", list(SAMPLES.keys()))
-
     st.divider()
     st.markdown(f"### 📜 Sleigh Manifest ({len(st.session_state.saved_gifts)})")
     if not st.session_state.saved_gifts:
@@ -298,7 +272,6 @@ with st.container(border=True):
         )
     with c_in3:
         budget = st.number_input("💰 Max Budget", min_value=5, max_value=100000, value=s_budget, step=5)
-
     interests = st.text_area(
         "🧠 Interests, Obsessions & Aesthetic Vibe",
         value=s_interests,
