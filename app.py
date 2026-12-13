@@ -77,7 +77,7 @@ section[data-testid="stSidebar"] {
 }
 
 .elf-card {
-    background: rgba(15, 23, 42, 0.72);
+    background: rgba(15, 23, 42, 0.78);
     backdrop-filter: blur(16px);
     border-radius: 20px;
     padding: 22px;
@@ -85,23 +85,19 @@ section[data-testid="stSidebar"] {
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.elf-card:hover {
-    transform: translateY(-4px);
-}
-
 .elf-practical {
-    border: 1px solid rgba(56, 189, 248, 0.45);
-    box-shadow: 0 12px 35px rgba(14, 165, 233, 0.15);
+    border: 1px solid rgba(56, 189, 248, 0.5);
+    box-shadow: 0 12px 35px rgba(14, 165, 233, 0.18);
 }
 
 .elf-sentimental {
-    border: 1px solid rgba(244, 114, 182, 0.45);
-    box-shadow: 0 12px 35px rgba(236, 72, 153, 0.15);
+    border: 1px solid rgba(244, 114, 182, 0.5);
+    box-shadow: 0 12px 35px rgba(236, 72, 153, 0.18);
 }
 
 .elf-chaotic {
-    border: 1px solid rgba(192, 132, 252, 0.5);
-    box-shadow: 0 12px 35px rgba(168, 85, 247, 0.18);
+    border: 1px solid rgba(192, 132, 252, 0.55);
+    box-shadow: 0 12px 35px rgba(168, 85, 247, 0.22);
 }
 
 .elf-header {
@@ -125,8 +121,8 @@ section[data-testid="stSidebar"] {
 .badge-chaotic { background: rgba(192, 132, 252, 0.18); color: #d8b4fe; border: 1px solid rgba(192, 132, 252, 0.4); }
 
 .gift-box {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 14px;
     padding: 12px 14px;
     margin: 12px 0;
@@ -148,14 +144,14 @@ section[data-testid="stSidebar"] {
     font-size: 0.94rem;
     line-height: 1.55;
     font-style: italic;
-    border-left: 3px solid rgba(250, 204, 21, 0.5);
+    border-left: 3px solid rgba(250, 204, 21, 0.55);
     padding-left: 12px;
     margin-top: 12px;
 }
 
 .banter-bubble {
-    background: rgba(30, 41, 59, 0.75);
-    border: 1px solid rgba(148, 163, 184, 0.22);
+    background: rgba(30, 41, 59, 0.78);
+    border: 1px solid rgba(148, 163, 184, 0.25);
     border-radius: 14px;
     padding: 12px 16px;
     margin-bottom: 10px;
@@ -164,11 +160,11 @@ section[data-testid="stSidebar"] {
 }
 
 .santa-plaque {
-    background: linear-gradient(135deg, rgba(127, 29, 29, 0.65) 0%, rgba(15, 23, 42, 0.92) 55%, rgba(120, 53, 15, 0.65) 100%);
+    background: linear-gradient(135deg, rgba(127, 29, 29, 0.7) 0%, rgba(15, 23, 42, 0.94) 55%, rgba(120, 53, 15, 0.7) 100%);
     border: 2px solid #facc15;
     border-radius: 24px;
     padding: 28px;
-    box-shadow: 0 20px 55px rgba(250, 204, 21, 0.18);
+    box-shadow: 0 20px 55px rgba(250, 204, 21, 0.22);
     margin-top: 14px;
 }
 
