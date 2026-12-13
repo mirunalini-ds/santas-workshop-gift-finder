@@ -196,6 +196,14 @@ if summon_btn or reroll_btn:
         twist_seed = random.randint(100, 999) + st.session_state.reroll_count
         with st.spinner("🔔 Ringing the Workshop Bell... Barnaby, Holly & Pip are arguing furiously..."):
             try:
-                client = genai.Client(api_key=api_key)
-                prompt = (
-                    f"You are running Santa's Workshop Gift Finder. Recipient: {person_label}. Interests: {interests}. "
+                              client = genai.Client(api_key=api_key)
+                prompt = f"You are running Santa's Workshop Gift Finder. Recipient: {person_label}. Interests: {interests}. Strict Max Budget: {budget} {currency}. Variation seed #{twist_seed}. Three elves must pitch ONE specific real-world gift strictly within budget and defend it with personality: 1) Barnaby (Practical Elf: loves usefulness and value), 2) Holly (Sentimental Elf: loves emotional meaning and nostalgia), 3) Pip (Chaotic Elf: loves hilarious wild-card gifts and roasts Barnaby & Holly). Then Santa makes the final call with a warm 2-sentence explanation. Return ONLY valid JSON with keys: practical_elf (dict: gift_name, estimated_price, argument), sentimental_elf (dict: gift_name, estimated_price, argument), chaotic_elf (dict: gift_name, estimated_price, argument), debate_banter (list of 3 short roast/debate lines prefixed with speaker emoji and name), santa_verdict (dict: winning_gift, estimated_price, winning_elf, match_score, reason)."
+                response = client.models.generate_content(
+                    model="gemini-2.5-flash",
+                    contents=prompt,
+                    config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0.88),
+                )
+                data = json.loads(response.text)
+                data["person"] = person_label
+                st.session_state.last_result = data
+
