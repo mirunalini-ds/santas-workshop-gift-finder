@@ -206,4 +206,6 @@ if summon_btn or reroll_btn:
                 data = json.loads(response.text)
                 data["person"] = person_label
                 st.session_state.last_result = data
+            except Exception as e:
+                st.error(f"Workshop sleigh hiccup: {e}")
 
