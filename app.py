@@ -201,8 +201,6 @@ with st.sidebar:
     st.divider()
     st.markdown("### ⚡ Quick-Load Demo Profiles")
     chosen_sample = st.selectbox("Autofill a Persona:", list(SAMPLES.keys()))
-        st.markdown("### ⚡ Quick-Load Demo Profiles")
-    chosen_sample = st.selectbox("Autofill a Persona:", list(SAMPLES.keys()))
     if st.session_state.get("prev_sample") != chosen_sample:
         st.session_state.prev_sample = chosen_sample
         if chosen_sample == "✨ Custom Recipient":
